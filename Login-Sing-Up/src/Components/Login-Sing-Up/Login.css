@@ -1,0 +1,148 @@
+/* * {
+  background-color: #ffffff;
+  padding: 0;
+  margin: 0;
+}
+.login {
+  border: 1px solid red;
+  padding: 8rem 7rem;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+.title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  color: #481cc0;
+  font-family: sans-serif;
+  margin-bottom: 10px;
+}
+/* .underline {
+  background-color: #481cc0;
+  width: 61px;
+  height: 6px;
+  border-radius: 9px;
+} */
+/* .inputs {
+}
+.input {
+  margin-top: 20px;
+  background-color: #481cc0;
+}
+.input input {
+  width: 15rem;
+  height: 45px;
+} */
+* body {
+  margin: 0;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center; /* centre horizontal */
+  align-items: center; /* centre vertical */
+
+  background: #4facfe;
+}
+
+/* Container plus large */
+.container {
+  width: 100%;
+  max-width: 420px; /* avant 350px */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card login plus grande */
+.login {
+  background: white;
+  padding: 40px 40px; /* plus d’espace */
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Title plus visible */
+.title {
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  font-family: sans-serif;
+  margin-bottom: 20px;
+}
+
+/* Inputs spacing */
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* plus d’espace */
+}
+
+/* Input box plus grande */
+.input {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  padding: 10px 15px; /* plus grand */
+  border-radius: 5px;
+}
+
+/* Input texte plus grand */
+.input input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  /* font-size: 16px; */
+  padding: 8px;
+  width: 14rem;
+}
+
+/* Icônes plus grandes */
+.input svg {
+  font-size: 20px;
+  margin-left: 10px;
+  color: #555;
+}
+.forgot-Password {
+  margin-top: 20px;
+  font-family: sans-serif;
+  font-size: small;
+}
+.forgot-Password span {
+  color: #4facfe;
+}
+.forgot-Password span:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Boutons plus grands */
+.submit-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 30px;
+}
+.submut {
+  /* display: flex; */
+  /* text-align: center;
+  
+  /* border-radius: 10px; */
+  background: #4facfe;
+  color: white;
+  padding: 10px 29px;
+  border-radius: 15px;
+  cursor: pointer;
+
+  /* font-size: 16px; */
+  /* cursor: pointer; */
+  /* transition: 0.3s; */
+}
+.gray {
+  background-color: #f1f1f1;
+  color: #555;
+}
